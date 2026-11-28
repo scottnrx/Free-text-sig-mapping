@@ -1,0 +1,12 @@
+# Local environment files (secrets)
+.env
+.env.*
+!.env.example
+
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter artifacts
+.ipynb_checkpoints/
